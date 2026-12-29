@@ -1,27 +1,31 @@
 ---
+import SectionBackground from './SectionBackground.astro';
+
 const caseStudies = [
   {
-    title: 'Reducing Load Time by 70%',
-    client: 'Acme Corp',
-    role: 'Lead Developer',
+    title: 'Reducing Inference Latency by 70%',
+    client: 'Acme AI',
+    role: 'ML Engineer',
     duration: '3 months',
-    summary: 'Optimized a slow e-commerce site through lazy loading, code splitting, and CDN optimization — resulting in dramatic performance gains.',
-    results: ['70% faster load', '40% more conversions', '99.9% uptime'],
+    summary: 'Optimized a production LLM inference pipeline through quantization, caching, and batching — cutting latency by 70% while maintaining quality.',
+    results: ['70% faster inference', '60% lower cost', '99.9% uptime'],
     image: '/images/case-1.jpg',
   },
   {
-    title: 'Scaling to 1M+ Users',
+    title: 'Scaling ML to 1M+ Predictions/Day',
     client: 'StartupXYZ',
-    role: 'Backend Architect',
+    role: 'Lead ML Engineer',
     duration: '6 months',
-    summary: 'Redesigned the backend architecture to handle massive scale while reducing infrastructure costs.',
-    results: ['1M+ active users', '50% cost reduction', '99.99% uptime'],
+    summary: 'Redesigned the ML serving architecture to handle massive scale while reducing infrastructure costs.',
+    results: ['1M+ predictions/day', '50% cost reduction', '99.99% uptime'],
     image: '/images/case-2.jpg',
   },
 ];
 ---
-<section id="case-studies" class="section bg-navy-light/30">
-  <div class="container-custom">
+<section id="case-studies" class="section relative overflow-hidden">
+  <SectionBackground variant="subtle" position="bottom" />
+  
+  <div class="container-custom relative z-10">
     <h2 class="section-title">
       <span class="num">03.</span> Case Studies
     </h2>

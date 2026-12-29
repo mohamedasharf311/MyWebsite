@@ -1,0 +1,70 @@
+---
+const caseStudies = [
+  {
+    title: 'Reducing Load Time by 70%',
+    client: 'Acme Corp',
+    role: 'Lead Developer',
+    duration: '3 months',
+    summary: 'Optimized a slow e-commerce site through lazy loading, code splitting, and CDN optimization — resulting in dramatic performance gains.',
+    results: ['70% faster load', '40% more conversions', '99.9% uptime'],
+    image: '/images/case-1.jpg',
+  },
+  {
+    title: 'Scaling to 1M+ Users',
+    client: 'StartupXYZ',
+    role: 'Backend Architect',
+    duration: '6 months',
+    summary: 'Redesigned the backend architecture to handle massive scale while reducing infrastructure costs.',
+    results: ['1M+ active users', '50% cost reduction', '99.99% uptime'],
+    image: '/images/case-2.jpg',
+  },
+];
+---
+<section id="case-studies" class="section bg-navy-light/30">
+  <div class="container-custom">
+    <h2 class="section-title">
+      <span class="num">03.</span> Case Studies
+    </h2>
+    
+    <div class="space-y-8">
+      {caseStudies.map((study, idx) => (
+        <div class="card grid md:grid-cols-5 gap-8 items-center">
+          <div class={`md:col-span-2 ${idx % 2 === 1 ? 'md:order-2' : ''}`}>
+            <div class="aspect-video rounded-md overflow-hidden bg-navy-lighter">
+              <img 
+                src={study.image} 
+                alt={study.title}
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+          </div>
+          
+          <div class={`md:col-span-3 ${idx % 2 === 1 ? 'md:order-1' : ''}`}>
+            <p class="text-accent text-sm font-mono mb-2">
+              {study.client} · {study.role} · {study.duration}
+            </p>
+            <h3 class="text-2xl font-bold mb-4">{study.title}</h3>
+            <p class="text-silver mb-6 leading-relaxed">{study.summary}</p>
+            
+            <div class="grid grid-cols-3 gap-4 mb-6">
+              {study.results.map(result => (
+                <div class="text-center p-3 bg-navy rounded-md">
+                  <p class="text-accent font-bold text-lg">{result.split(' ')[0]}</p>
+                  <p class="text-silver text-xs">{result.split(' ').slice(1).join(' ')}</p>
+                </div>
+              ))}
+            </div>
+            
+            <a href="#" class="text-accent text-sm font-medium hover:underline inline-flex items-center gap-2">
+              Read Full Case Study
+              <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

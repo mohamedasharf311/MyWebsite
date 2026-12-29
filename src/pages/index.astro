@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navbar from '../components/Navbar.astro';
+import Hero from '../components/Hero.astro';
+import About from '../components/About.astro';
+import Projects from '../components/Projects.astro';
+import CaseStudies from '../components/CaseStudies.astro';
+import Articles from '../components/Articles.astro';
+import Services from '../components/Services.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+---
+<BaseLayout 
+  title="Your Name — Full-Stack Developer"
+  description="Full-stack developer specializing in building fast, accessible, and beautiful digital experiences."
+>
+  <Navbar />
+  <main>
+    <Hero />
+    <About />
+    <Projects />
+    <CaseStudies />
+    <Articles />
+    <Services />
+    <Contact />
+  </main>
+  <Footer />
+</BaseLayout>

@@ -1,0 +1,56 @@
+---
+const services = [
+  {
+    icon: '⚡',
+    title: 'Web Development',
+    description: 'Building fast, modern web applications with React, Next.js, or Astro.',
+    features: ['Custom web apps', 'Landing pages', 'Performance optimization'],
+  },
+  {
+    icon: '🎨',
+    title: 'UI/UX Implementation',
+    description: 'Turning designs into pixel-perfect, responsive, and accessible interfaces.',
+    features: ['Design systems', 'Responsive layouts', 'Accessibility'],
+  },
+  {
+    icon: '🔧',
+    title: 'Technical Consulting',
+    description: 'Helping teams make the right technical decisions and improve their workflow.',
+    features: ['Architecture review', 'Code audit', 'Best practices'],
+  },
+  {
+    icon: '🚀',
+    title: 'Performance Audits',
+    description: 'Identifying bottlenecks and implementing solutions for faster websites.',
+    features: ['Core Web Vitals', 'Bundle analysis', 'Caching strategy'],
+  },
+];
+---
+<section id="services" class="section bg-navy-light/30">
+  <div class="container-custom">
+    <h2 class="section-title">
+      <span class="num">05.</span> Services
+    </h2>
+    
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      {services.map(service => (
+        <div class="card group">
+          <div class="text-4xl mb-4">{service.icon}</div>
+          <h3 class="text-lg font-bold mb-3 text-offwhite group-hover:text-accent transition-colors">
+            {service.title}
+          </h3>
+          <p class="text-silver text-sm mb-4 leading-relaxed">
+            {service.description}
+          </p>
+          <ul class="space-y-1">
+            {service.features.map(feature => (
+              <li class="text-silver-light text-xs flex items-center gap-2">
+                <span class="text-accent">✓</span> {feature}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

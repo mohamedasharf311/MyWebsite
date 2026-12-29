@@ -1,13 +1,16 @@
 ---
+import SectionBackground from './SectionBackground.astro';
 ---
-<section id="contact" class="section">
-  <div class="container-custom max-w-3xl text-center">
+<section id="contact" class="section relative overflow-hidden">
+  <SectionBackground variant="default" position="bottom" />
+  
+  <div class="container-custom max-w-3xl text-center relative z-10">
     <h2 class="section-title justify-center">
       <span class="num">06.</span> Get In Touch
     </h2>
     
     <p class="text-silver text-lg mb-10 leading-relaxed">
-      I'm currently open to new opportunities and freelance projects.
+      I'm currently open to new AI/ML opportunities and freelance projects.
       Whether you have a question or just want to say hi, my inbox is always open!
     </p>
     

@@ -1,0 +1,89 @@
+---
+const projects = [
+  {
+    title: 'E-commerce Platform',
+    description: 'Modern shopping experience with real-time inventory, secure payments, and admin dashboard.',
+    tags: ['Next.js', 'Stripe', 'PostgreSQL'],
+    image: '/images/project-1.jpg',
+    link: 'https://github.com/yourusername/project1',
+    featured: true,
+  },
+  {
+    title: 'Task Management App',
+    description: 'Collaborative task manager with real-time updates, team workspaces, and analytics.',
+    tags: ['React', 'Firebase', 'Tailwind'],
+    image: '/images/project-2.jpg',
+    link: 'https://github.com/yourusername/project2',
+    featured: true,
+  },
+  {
+    title: 'Portfolio Website',
+    description: 'Personal portfolio built with Astro and Tailwind CSS, deployed on Vercel.',
+    tags: ['Astro', 'Tailwind', 'Vercel'],
+    image: '/images/project-3.jpg',
+    link: 'https://github.com/yourusername/project3',
+    featured: false,
+  },
+];
+---
+<section id="projects" class="section">
+  <div class="container-custom">
+    <h2 class="section-title">
+      <span class="num">02.</span> Featured Projects
+    </h2>
+    
+    <div class="grid md:grid-cols-2 gap-8">
+      {projects.filter(p => p.featured).map((project) => (
+        <a 
+          href={project.link}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="card group"
+        >
+          <div class="aspect-video bg-navy-lighter rounded-md mb-5 overflow-hidden">
+            <img 
+              src={project.image} 
+              alt={project.title}
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+            />
+          </div>
+          
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold text-offwhite group-hover:text-accent transition-colors">
+              {project.title}
+            </h3>
+            <svg class="w-5 h-5 text-silver group-hover:text-accent transition-colors shrink-0 mt-1" 
+                 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" 
+                 stroke="currentColor" stroke-width="2">
+              <path d="M7 17L17 7M17 7H7M17 7V17"/>
+            </svg>
+          </div>
+          
+          <p class="text-silver text-sm mb-4 leading-relaxed">
+            {project.description}
+          </p>
+          
+          <div class="flex flex-wrap gap-2">
+            {project.tags.map(tag => (
+              <span class="text-xs font-mono text-accent bg-accent/10 px-2 py-1 rounded">
+                {tag}
+              </span>
+            ))}
+          </div>
+        </a>
+      ))}
+    </div>
+    
+    <div class="text-center mt-12">
+      <a 
+        href="https://github.com/yourusername" 
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-secondary"
+      >
+        View All Projects
+      </a>
+    </div>
+  </div>
+</section>

@@ -1,33 +1,37 @@
 ---
+import SectionBackground from './SectionBackground.astro';
+
 const services = [
   {
-    icon: '⚡',
-    title: 'Web Development',
-    description: 'Building fast, modern web applications with React, Next.js, or Astro.',
-    features: ['Custom web apps', 'Landing pages', 'Performance optimization'],
+    icon: '🧠',
+    title: 'LLM & GenAI',
+    description: 'Building custom AI assistants, RAG systems, and LLM-powered applications.',
+    features: ['Custom chatbots', 'RAG pipelines', 'Fine-tuning'],
   },
   {
-    icon: '🎨',
-    title: 'UI/UX Implementation',
-    description: 'Turning designs into pixel-perfect, responsive, and accessible interfaces.',
-    features: ['Design systems', 'Responsive layouts', 'Accessibility'],
+    icon: '👁️',
+    title: 'Computer Vision',
+    description: 'Real-time object detection, image classification, and video analytics.',
+    features: ['Object detection', 'Segmentation', 'Edge deployment'],
   },
   {
-    icon: '🔧',
-    title: 'Technical Consulting',
-    description: 'Helping teams make the right technical decisions and improve their workflow.',
-    features: ['Architecture review', 'Code audit', 'Best practices'],
+    icon: '⚙️',
+    title: 'MLOps & Deployment',
+    description: 'Taking ML models from notebook to production with best practices.',
+    features: ['CI/CD for ML', 'Monitoring', 'Scaling'],
   },
   {
-    icon: '🚀',
-    title: 'Performance Audits',
-    description: 'Identifying bottlenecks and implementing solutions for faster websites.',
-    features: ['Core Web Vitals', 'Bundle analysis', 'Caching strategy'],
+    icon: '📊',
+    title: 'Data & Analytics',
+    description: 'Building data pipelines and analytics solutions that drive insights.',
+    features: ['Data pipelines', 'Feature stores', 'A/B testing'],
   },
 ];
 ---
-<section id="services" class="section bg-navy-light/30">
-  <div class="container-custom">
+<section id="services" class="section relative overflow-hidden">
+  <SectionBackground variant="subtle" position="center" />
+  
+  <div class="container-custom relative z-10">
     <h2 class="section-title">
       <span class="num">05.</span> Services
     </h2>

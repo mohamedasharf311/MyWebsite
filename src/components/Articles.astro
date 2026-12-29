@@ -1,33 +1,37 @@
 ---
+import SectionBackground from './SectionBackground.astro';
+
 const articles = [
   {
-    title: 'Why I Switched to Astro for Static Sites',
-    excerpt: 'A deep dive into how Astro changed my approach to building fast websites.',
+    title: 'Fine-Tuning LLMs: A Practical Guide',
+    excerpt: 'Everything you need to know about fine-tuning large language models for domain-specific tasks.',
     date: 'Dec 15, 2024',
-    readTime: '5 min read',
-    tags: ['Astro', 'Performance'],
-    link: '#',
-  },
-  {
-    title: 'The Complete Guide to Web Performance',
-    excerpt: 'Everything you need to know about making your web apps blazingly fast.',
-    date: 'Nov 28, 2024',
     readTime: '12 min read',
-    tags: ['Performance', 'Optimization'],
+    tags: ['LLM', 'Fine-Tuning'],
     link: '#',
   },
   {
-    title: 'Building Accessible UIs with Tailwind',
-    excerpt: 'Practical tips for creating accessible interfaces without sacrificing aesthetics.',
+    title: 'Building Production RAG Systems',
+    excerpt: 'Lessons learned from deploying retrieval-augmented generation at scale.',
+    date: 'Nov 28, 2024',
+    readTime: '10 min read',
+    tags: ['RAG', 'Vector DB'],
+    link: '#',
+  },
+  {
+    title: 'MLOps Best Practices for 2025',
+    excerpt: 'A practical checklist for deploying and monitoring ML models in production.',
     date: 'Nov 10, 2024',
     readTime: '8 min read',
-    tags: ['Accessibility', 'Tailwind'],
+    tags: ['MLOps', 'Deployment'],
     link: '#',
   },
 ];
 ---
-<section id="articles" class="section">
-  <div class="container-custom">
+<section id="articles" class="section relative overflow-hidden">
+  <SectionBackground variant="dots" position="top" />
+  
+  <div class="container-custom relative z-10">
     <h2 class="section-title">
       <span class="num">04.</span> Technical Articles
     </h2>

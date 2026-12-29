@@ -1,0 +1,61 @@
+---
+const articles = [
+  {
+    title: 'Why I Switched to Astro for Static Sites',
+    excerpt: 'A deep dive into how Astro changed my approach to building fast websites.',
+    date: 'Dec 15, 2024',
+    readTime: '5 min read',
+    tags: ['Astro', 'Performance'],
+    link: '#',
+  },
+  {
+    title: 'The Complete Guide to Web Performance',
+    excerpt: 'Everything you need to know about making your web apps blazingly fast.',
+    date: 'Nov 28, 2024',
+    readTime: '12 min read',
+    tags: ['Performance', 'Optimization'],
+    link: '#',
+  },
+  {
+    title: 'Building Accessible UIs with Tailwind',
+    excerpt: 'Practical tips for creating accessible interfaces without sacrificing aesthetics.',
+    date: 'Nov 10, 2024',
+    readTime: '8 min read',
+    tags: ['Accessibility', 'Tailwind'],
+    link: '#',
+  },
+];
+---
+<section id="articles" class="section">
+  <div class="container-custom">
+    <h2 class="section-title">
+      <span class="num">04.</span> Technical Articles
+    </h2>
+    
+    <div class="grid md:grid-cols-3 gap-6">
+      {articles.map(article => (
+        <a href={article.link} class="card group flex flex-col">
+          <div class="flex items-center gap-3 text-xs text-silver mb-3">
+            <span>{article.date}</span>
+            <span>·</span>
+            <span>{article.readTime}</span>
+          </div>
+          
+          <h3 class="text-lg font-bold mb-3 text-offwhite group-hover:text-accent transition-colors">
+            {article.title}
+          </h3>
+          
+          <p class="text-silver text-sm mb-4 leading-relaxed flex-grow">
+            {article.excerpt}
+          </p>
+          
+          <div class="flex flex-wrap gap-2 mt-auto">
+            {article.tags.map(tag => (
+              <span class="text-xs font-mono text-silver-light">#{tag}</span>
+            ))}
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>

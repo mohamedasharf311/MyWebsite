@@ -1,33 +1,37 @@
 ---
+import SectionBackground from './SectionBackground.astro';
+
 const projects = [
   {
-    title: 'E-commerce Platform',
-    description: 'Modern shopping experience with real-time inventory, secure payments, and admin dashboard.',
-    tags: ['Next.js', 'Stripe', 'PostgreSQL'],
+    title: 'LLM-Powered Chatbot',
+    description: 'Production RAG chatbot with custom knowledge base, streaming responses, and citation support.',
+    tags: ['Python', 'LangChain', 'Pinecone', 'FastAPI'],
     image: '/images/project-1.jpg',
     link: 'https://github.com/yourusername/project1',
     featured: true,
   },
   {
-    title: 'Task Management App',
-    description: 'Collaborative task manager with real-time updates, team workspaces, and analytics.',
-    tags: ['React', 'Firebase', 'Tailwind'],
+    title: 'Computer Vision Pipeline',
+    description: 'Real-time object detection system deployed on edge devices with 95% accuracy.',
+    tags: ['PyTorch', 'YOLOv8', 'OpenCV', 'Docker'],
     image: '/images/project-2.jpg',
     link: 'https://github.com/yourusername/project2',
     featured: true,
   },
   {
-    title: 'Portfolio Website',
-    description: 'Personal portfolio built with Astro and Tailwind CSS, deployed on Vercel.',
-    tags: ['Astro', 'Tailwind', 'Vercel'],
+    title: 'MLOps Platform',
+    description: 'End-to-end ML platform for training, deployment, and monitoring models in production.',
+    tags: ['MLflow', 'Kubernetes', 'AWS', 'Airflow'],
     image: '/images/project-3.jpg',
     link: 'https://github.com/yourusername/project3',
     featured: false,
   },
 ];
 ---
-<section id="projects" class="section">
-  <div class="container-custom">
+<section id="projects" class="section relative overflow-hidden">
+  <SectionBackground variant="dots" position="center" />
+  
+  <div class="container-custom relative z-10">
     <h2 class="section-title">
       <span class="num">02.</span> Featured Projects
     </h2>
